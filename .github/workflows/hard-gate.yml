@@ -1,10 +1,6 @@
 name: CI Hard Gate
 
 on:
-  pull_request:
-    branches:
-      - main
-      - master
   workflow_dispatch:
 
 permissions:

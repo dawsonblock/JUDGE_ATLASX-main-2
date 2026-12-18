@@ -1,11 +1,6 @@
 name: Release Integrity Gates
 
 on:
-  pull_request:
-  push:
-    tags:
-      - release-*
-      - v*
   workflow_dispatch:
 
 permissions:

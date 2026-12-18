@@ -1,14 +1,6 @@
 name: Quality Gate
 
 on:
-  push:
-    branches:
-      - main
-      - master
-  pull_request:
-    branches:
-      - main
-      - master
   workflow_dispatch: # Allow this workflow to be called by other workflows (azure-deploy.yml)
 
   workflow_call:
